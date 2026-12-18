@@ -1,0 +1,110 @@
+YETI RACK + SOAPBOX: TIPS FOR A GOOD VOICE SOUND
+================================================
+
+Work through these in order. Each step depends on the one before it.
+
+
+1. SET THE MIC'S OWN GAIN FIRST
+-------------------------------
+- Keep "Yeti hardware boost" low (around 10 dB). It is digital gain inside the mic, and
+  if it clips there, nothing afterwards can fix it.
+- Use the PHYSICAL GAIN KNOB on the Yeti so normal speech peaks around -12 on the
+  MIC (raw) meter. If Yeti Rack warns that the mic is clipping, turn the knob down.
+- Get close to the mic: about a hand's width (10-15 cm) and speak into the side with
+  the Blue logo (the Yeti is side-address). Being closer gives more voice compared with
+  room noise, which no software setting can do.
+- For voice, set the pattern switch on the back of the Yeti to cardioid (the heart shape).
+
+
+2. SET YOUR LEVEL WITH THE PRE-AMP
+---------------------------------
+- Talk normally and raise the Pre-amp until the OUTPUT meter peaks around -6 to -3.
+- The pre-amp works in 0.1 dB steps. Scroll on the number for fine steps, and hold
+  Ctrl while scrolling for steps 10 times bigger. Double-click any label to reset it.
+
+
+3. NOISE: GATE AND EXPANDER
+---------------------------
+- Click "Measure room noise..." and stay silent for 4 seconds. It sets the gate and
+  expander thresholds just above your room's noise.
+- Leave "Thresholds follow pre-amp" ticked. The gate and expander come after the
+  pre-amp, so raising the pre-amp also raises the noise they hear. With this ticked,
+  their thresholds move with the pre-amp automatically.
+- If you change the room (fan on, window open), measure again.
+- Gate or expander?
+    Gate      - silence between words. Best for calls.
+    Expander  - turns pauses down instead of cutting them. Sounds more natural, so it's
+                better for recordings.
+  Usually you only need one of them on.
+- If quiet word endings get cut off, lower the threshold slightly or lengthen the
+  Hold or Release.
+
+
+4. HISS AND HIGH-PITCHED NOISE
+------------------------------
+Hiss is broad, steady noise. Several settings make it more noticeable:
+
+- Compressor make-up gain lifts everything, hiss included. Prefer more pre-amp and
+  less make-up (e.g. make-up +3 to +4 dB rather than +8).
+- EQ boosts at 3-5 kHz (Mid 2) and 10 kHz (high shelf) land exactly where hiss is
+  most audible. Try: Mid 2 at about +1 dB, high shelf at -2 to -4 dB.
+- An expander or gate that opens when you talk makes the hiss rise and fall with your
+  voice ("breathing"). This is more noticeable than steady hiss. Re-measuring the
+  room noise usually fixes it.
+- Low-pass filter (Input section): removes everything above its frequency.
+    14 kHz         - removes the top end of hiss with no audible loss in speech.
+    12 kHz         - stronger. Speech is still natural.
+    below 8-10 kHz - starts to sound dull or like a telephone.
+- Use the Monitor and Bypass (A/B) buttons to hear what each change does.
+
+
+5. TONE (EQ)
+------------
+Good starting points for a spoken voice:
+- Boomy or muddy (too close to the mic): low shelf around 120 Hz, -2 to -4 dB.
+- Boxy or "in a cupboard": Mid 1 around 250-400 Hz, -2 to -3 dB.
+- Unclear or muffled: Mid 2 around 3-5 kHz, +1 to +3 dB.
+- Harsh "s" sounds: high shelf -2 dB, or move slightly off-axis from the mic.
+Small changes (1-3 dB) are usually enough. Cutting sounds more natural than boosting.
+
+
+6. COMPRESSOR AND LIMITER
+-------------------------
+- Compressor: evens out loud and quiet speech. Ratio 2:1 to 4:1 suits voice. Set the
+  threshold so it is only working when you speak up.
+- Limiter: a safety net that stops peaks going over the ceiling. Keep it on.
+    Calls      - look-ahead 0.1 ms (no noticeable delay).
+    Recordings - look-ahead 5 ms (cleaner peaks; the small delay doesn't matter).
+
+
+7. MONITORING
+-------------
+- Always use headphones. Speakers will feed back into the mic.
+- The monitor is slightly delayed. That's fine for adjusting settings, but tiring to
+  talk over for long.
+- On the Yeti's own headphone jack, Yeti Rack mutes the Yeti's built-in direct monitor
+  while monitoring, so you don't hear raw and processed sound together.
+
+
+8. VIDEO CALLS
+--------------
+- Click "Make default mic" in Yeti Rack, or pick "Yeti (Processed)" in the call app.
+- In the call app, turn OFF "automatically adjust microphone volume" (Chrome, Zoom,
+  Teams, Discord). Otherwise it fights your settings.
+- Turn the call app's own noise suppression off or to low. Yeti Rack is doing that already.
+- Use the "Call" preset as a starting point: gate on, low-delay limiter.
+
+
+9. RECORDING WITH SOAPBOX
+-------------------------
+- Ctrl+R records, pauses and resumes. Ctrl+E stops and saves.
+- Check the meter before you start: peaks around -6 to -3.
+- Record a 10-second test and play it back before a long session.
+- Pausing holds the clock and the file. You get one continuous recording with no joins.
+- Recordings are saved as lossless FLAC (about 300 MB per hour). Export is for sharing:
+    MP3 96 kbps mono  - plays everywhere.
+    Opus 48 kbps mono - smaller and better, but not every player supports it.
+- Loudness: -16 LUFS is the podcast standard. If the export warns that your
+  recording was very quiet, use more pre-amp next time. Raising the level afterwards
+  raises the noise too.
+- Use the Notes box for show notes. They are added to the exported file.

@@ -1,0 +1,4 @@
+#!/bin/sh
+# Launcher: works from a symlink too.
+HERE="$(dirname "$(readlink -f "$0")")"
+cd "$HERE" && exec python3 -m yeti_rack "$@"
