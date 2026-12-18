@@ -1,5 +1,13 @@
 # Yeti Rack
 
+I have a Blue Yeti, and I struggled to control it well. Its gain is hard to set (see
+[below](#why-the-yeti-is-hard-to-set)), and Linux gives you little beyond one volume slider.
+Yeti Rack is the app I built to fix that. It gives you total control over the mic's sound,
+from gain to gate, EQ, compression and limiting, so you can get the most out of this
+popular condenser mic.
+
+## What it does
+
 Fine control of a Blue Yeti USB microphone on Linux (PipeWire). Adds a virtual
 microphone, **"Yeti (Processed)"**, that any app can record from: Zoom, browsers,
 OBS, ffmpeg. A small window controls it live.
